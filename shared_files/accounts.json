@@ -3,5 +3,10 @@
     "firstName": "Frutaz",
     "lastName": "",
     "isAdmin": true
+  },
+  {
+    "firstName": "Семен",
+    "lastName": "",
+    "isAdmin": true
   }
 ]
