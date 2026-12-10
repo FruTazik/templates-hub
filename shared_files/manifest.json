@@ -20,5 +20,16 @@
     ],
     "isFolder": false,
     "folderPath": "Фото"
+  },
+  {
+    "id": 113174200201744,
+    "name": "demo.html",
+    "createdAt": 1796886220779,
+    "iconEmoji": "🧩",
+    "editors": [
+      "Семен"
+    ],
+    "isFolder": false,
+    "folderPath": ""
   }
 ]
