@@ -1,14 +1,5 @@
 [
   {
-    "id": 1323240820946563,
-    "name": "stiker1.webp",
-    "createdAt": 1796720311054,
-    "iconEmoji": "🖼️",
-    "editors": [
-      "Семен"
-    ]
-  },
-  {
     "id": 113136475291896,
     "name": "Фото",
     "createdAt": 1796886183032,
@@ -18,5 +9,16 @@
     ],
     "isFolder": true,
     "folderPath": ""
+  },
+  {
+    "id": 1323240820946563,
+    "name": "stiker1.webp",
+    "createdAt": 1796720311054,
+    "iconEmoji": "🖼️",
+    "editors": [
+      "Семен"
+    ],
+    "isFolder": false,
+    "folderPath": "Фото"
   }
 ]
