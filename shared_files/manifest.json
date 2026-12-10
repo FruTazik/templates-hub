@@ -7,5 +7,16 @@
     "editors": [
       "Семен"
     ]
+  },
+  {
+    "id": 113136475291896,
+    "name": "Фото",
+    "createdAt": 1796886183032,
+    "iconEmoji": "📁",
+    "editors": [
+      "Семен"
+    ],
+    "isFolder": true,
+    "folderPath": ""
   }
 ]
