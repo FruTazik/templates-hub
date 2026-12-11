@@ -8,5 +8,10 @@
     "firstName": "Frutaz",
     "lastName": "",
     "isAdmin": true
+  },
+  {
+    "firstName": "Арсений",
+    "lastName": "",
+    "isAdmin": false
   }
 ]
