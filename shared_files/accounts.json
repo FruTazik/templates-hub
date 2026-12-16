@@ -5,12 +5,12 @@
     "isAdmin": false
   },
   {
-    "firstName": "Семен",
+    "firstName": "Frutaz",
     "lastName": "",
     "isAdmin": true
   },
   {
-    "firstName": "Frutaz",
+    "firstName": "семен",
     "lastName": "",
     "isAdmin": true
   }
