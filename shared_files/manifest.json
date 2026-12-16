@@ -48,5 +48,19 @@
     "folderPath": "",
     "isPrivate": false,
     "allowedViewers": []
+  },
+  {
+    "id": 517513348106232,
+    "name": "demo.html",
+    "createdAt": 1797428827621,
+    "updatedAt": 1797428854694,
+    "iconEmoji": "🧩",
+    "editors": [
+      "семен"
+    ],
+    "isFolder": false,
+    "folderPath": "",
+    "isPrivate": false,
+    "allowedViewers": []
   }
 ]
