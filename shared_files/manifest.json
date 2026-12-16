@@ -34,5 +34,19 @@
     "folderPath": "",
     "isPrivate": false,
     "allowedViewers": []
+  },
+  {
+    "id": 517513345919769,
+    "name": "style.css",
+    "createdAt": 1797428827621,
+    "updatedAt": 1797428850489,
+    "iconEmoji": "🎨",
+    "editors": [
+      "семен"
+    ],
+    "isFolder": false,
+    "folderPath": "",
+    "isPrivate": false,
+    "allowedViewers": []
   }
 ]
