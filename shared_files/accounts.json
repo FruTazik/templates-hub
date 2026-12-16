@@ -1,16 +1,16 @@
 [
   {
-    "firstName": "Frutaz",
-    "lastName": "",
-    "isAdmin": true
-  },
-  {
     "firstName": "Арсений",
     "lastName": "",
     "isAdmin": false
   },
   {
     "firstName": "Семен",
+    "lastName": "",
+    "isAdmin": true
+  },
+  {
+    "firstName": "Frutaz",
     "lastName": "",
     "isAdmin": true
   }
