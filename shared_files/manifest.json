@@ -20,5 +20,19 @@
     ],
     "isFolder": false,
     "folderPath": "Фото"
+  },
+  {
+    "id": 517513342611768,
+    "name": "app.js",
+    "createdAt": 1797428827621,
+    "updatedAt": 1797428845563,
+    "iconEmoji": "⚡",
+    "editors": [
+      "семен"
+    ],
+    "isFolder": false,
+    "folderPath": "",
+    "isPrivate": false,
+    "allowedViewers": []
   }
 ]
