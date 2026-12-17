@@ -18,5 +18,10 @@
     "firstName": "убил сему",
     "lastName": "петрик",
     "isAdmin": false
+  },
+  {
+    "firstName": "Баба Наташа",
+    "lastName": "",
+    "isAdmin": false
   }
 ]
