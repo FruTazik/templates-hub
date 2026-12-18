@@ -23,5 +23,10 @@
     "firstName": "Баба Наташа",
     "lastName": "",
     "isAdmin": false
+  },
+  {
+    "firstName": "Тавер",
+    "lastName": "",
+    "isAdmin": false
   }
 ]
