@@ -1,0 +1,10 @@
+{
+  "apps": {
+    "Roblox Clicker": [
+      "screen_capture",
+      "accessibility_clicks",
+      "overlay",
+      "local_storage"
+    ]
+  }
+}
