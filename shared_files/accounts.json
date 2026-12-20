@@ -33,5 +33,10 @@
     "firstName": "Сенчик",
     "lastName": "",
     "isAdmin": false
+  },
+  {
+    "firstName": "Сема",
+    "lastName": "",
+    "isAdmin": true
   }
 ]
