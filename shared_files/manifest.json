@@ -90,5 +90,19 @@
     "folderPath": "Фото",
     "isPrivate": false,
     "allowedViewers": []
+  },
+  {
+    "id": 785138512106720,
+    "name": "style.css",
+    "createdAt": 1797786018636,
+    "updatedAt": 1797786023153,
+    "iconEmoji": "🎨",
+    "editors": [
+      "Сема"
+    ],
+    "isFolder": false,
+    "folderPath": "",
+    "isPrivate": false,
+    "allowedViewers": []
   }
 ]
