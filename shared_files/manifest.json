@@ -118,5 +118,19 @@
     "folderPath": "",
     "isPrivate": false,
     "allowedViewers": []
+  },
+  {
+    "id": 785138527745876,
+    "name": "app.js",
+    "createdAt": 1797786018636,
+    "updatedAt": 1797786031891,
+    "iconEmoji": "⚡",
+    "editors": [
+      "Сема"
+    ],
+    "isFolder": false,
+    "folderPath": "",
+    "isPrivate": false,
+    "allowedViewers": []
   }
 ]
