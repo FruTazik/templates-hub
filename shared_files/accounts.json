@@ -30,13 +30,13 @@
     "isAdmin": false
   },
   {
-    "firstName": "Сема",
-    "lastName": "",
-    "isAdmin": true
-  },
-  {
     "firstName": "Сенчик",
     "lastName": "",
     "isAdmin": false
+  },
+  {
+    "firstName": "Сема",
+    "lastName": "",
+    "isAdmin": true
   }
 ]
