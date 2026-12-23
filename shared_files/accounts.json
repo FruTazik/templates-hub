@@ -25,11 +25,6 @@
     "isAdmin": false
   },
   {
-    "firstName": "Сема",
-    "lastName": "",
-    "isAdmin": true
-  },
-  {
     "firstName": "Тавер",
     "lastName": "",
     "isAdmin": false
@@ -38,5 +33,10 @@
     "firstName": "Баба Наташа",
     "lastName": "",
     "isAdmin": false
+  },
+  {
+    "firstName": "Сема",
+    "lastName": "",
+    "isAdmin": true
   }
 ]
